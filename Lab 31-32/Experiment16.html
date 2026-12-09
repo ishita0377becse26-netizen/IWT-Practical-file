@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Creative Shopping Website</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family:Arial,sans-serif;
+    background:#f5f0eb;
+}
+header{
+    background:#302020;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+header h1::after{
+    content:" ✨";
+    color:orange;
+}
+nav{
+    background:#e67e22;
+    padding:15px;
+    text-align:center;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+nav a:hover{
+    color:#302020;
+    text-decoration:underline;
+}
+.container{
+    padding:30px 20px;
+    text-align:center;
+}
+.container h2{
+    color:#8b4513;
+    margin-bottom:25px;
+}
+.container h2::before{
+    content:"★ ";
+    color:#e67e22;
+}
+.products{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+.card{
+    background:white;
+    width:250px;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 4px 10px #ccc;
+    transition:0.3s;
+}
+.card:hover{
+    transform:translateY(-8px);
+    background:#fff0dc;
+}
+.card img{
+    font-size:65px;
+    margin:15px;
+}
+.card h3{
+    color:#8b4513;
+    margin:10px;
+}
+.card p{
+    color:#555;
+    line-height:1.5;
+}
+.card p::after{
+    content:" ✔";
+    color:green;
+}
+.card button{
+    background:#e67e22;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    margin-top:15px;
+    border-radius:5px;
+    cursor:pointer;
+}
+.card button:hover{
+    background:#8b4513;
+}
+.card:nth-child(even){
+    border:2px solid #e67e22;
+}
+.card:first-child{
+    border:2px solid #8b4513;
+}
+.offer{
+    background:#302020;
+    color:white;
+    padding:30px;
+    margin:25px;
+    text-align:center;
+    border-radius:12px;
+}
+.offer h2::before{
+    content:"🎉 ";
+}
+.offer h2::after{
+    content:" 🎉";
+}
+footer{
+    background:#302020;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+footer p::before{
+    content:"© ";
+    color:orange;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>FASHION HUB</h1>
+<p>Discover Your Style, Shop Your Way!</p>
+</header>
+<nav>
+<a href="#home">Home</a>
+<a href="#products">Products</a>
+<a href="#offers">Offers</a>
+<a href="#contact">Contact</a>
+</nav>
+<section class="container" id="home">
+<h2>Our Featured Products</h2>
+<div class="products" id="products">
+<div class="card">
+<div style="font-size:65px;">👗</div>
+<h3>Stylish Dress</h3>
+<p>Beautiful and comfortable fashion wear.</p>
+<button>Shop Now</button>
+</div>
+<div class="card">
+<div style="font-size:65px;">👜</div>
+<h3>Fashion Bag</h3>
+<p>Trendy bags for everyday use.</p>
+<button>Shop Now</button>
+</div>
+<div class="card">
+<div style="font-size:65px;">👟</div>
+<h3>Sports Shoes</h3>
+<p>Comfortable shoes for daily activities.</p>
+<button>Shop Now</button>
+</div>
+<div class="card">
+<div style="font-size:65px;">⌚</div>
+<h3>Smart Watch</h3>
+<p>Modern watches with stylish designs.</p>
+<button>Shop Now</button>
+</div>
+</div>
+</section>
+<section class="offer" id="offers">
+<h2>Special Shopping Offer</h2>
+<p>Enjoy exciting discounts on your favourite products!</p>
+<h3>Flat 30% OFF</h3>
+</section>
+<footer id="contact">
+<h3>FASHION HUB</h3>
+<p>All Rights Reserved | Contact: fashionhub@gmail.com</p>
+<p>Home | About | Privacy Policy</p>
+</footer>
+</body>
+</html>
