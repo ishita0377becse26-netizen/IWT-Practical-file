@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>College Event Website</title>
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fa;
+    color: #333;
+}
+header {
+    background: #203864;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+nav {
+    background: #162b4d;
+    padding: 15px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+}
+nav a:hover {
+    color: #f1c40f;
+}
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+.intro {
+    text-align: center;
+    margin-bottom: 30px;
+}
+.events {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+.card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px #ccc;
+    transition: transform 0.3s;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+.card-content {
+    padding: 20px;
+}
+.card-content h3 {
+    color: #203864;
+    margin-bottom: 10px;
+}
+.card-content p {
+    line-height: 1.5;
+}
+button {
+    background: #203864;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background: #162b4d;
+}
+footer {
+    background: #203864;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+@media (max-width: 600px) {
+    header {
+        padding: 20px 10px;
+    }
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+    .container {
+        width: 94%;
+    }
+    .card img {
+        height: 170px;
+    }
+}
+</style>
+</head>
+<body>
+<header>
+<h1>ABC College Events</h1>
+<p>Explore, Participate and Celebrate</p>
+</header>
+<nav>
+<a href="#home">Home</a>
+<a href="#events">Events</a>
+<a href="#contact">Contact</a>
+</nav>
+<main class="container" id="home">
+<div class="intro">
+<h2>Upcoming College Events</h2>
+<p>Join exciting activities, competitions and cultural celebrations.</p>
+</div>
+<section class="events" id="events">
+<div class="card">
+<img src="21-1.png" alt="College music festival" loading="lazy" width="600" height="400">
+<div class="card-content">
+<h3>Music Festival</h3>
+<p>Enjoy live music, performances and entertainment with friends.</p>
+<button type="button">Register Now</button>
+</div>
+</div>
+<div class="card">
+<img src="21-2.png" alt="College conference event" loading="lazy" width="600" height="400">
+<div class="card-content">
+<h3>Tech Conference</h3>
+<p>Learn about new technologies and meet industry experts.</p>
+<button type="button">Register Now</button>
+</div>
+</div>
+<div class="card">
+<img src="21-3.png" alt="College cultural celebration" loading="lazy" width="600" height="400">
+<div class="card-content">
+<h3>Cultural Night</h3>
+<p>Celebrate talent, dance, music and cultural activities.</p>
+<button type="button">Register Now</button>
+</div>
+</div>
+<div class="card">
+<img src="21-4.png" alt="Students attending an educational event" loading="lazy" width="600" height="400">
+<div class="card-content">
+<h3>Workshop</h3>
+<p>Improve your skills through interactive learning sessions.</p>
+<button type="button">Register Now</button>
+</div>
+</div>
+</section>
+</main>
+<footer id="contact">
+<p>Contact: events@abccollege.edu</p>
+<p>© 2026 ABC College. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
